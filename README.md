@@ -1,1 +1,2 @@
 # Hubble-Tension-
+This pdf tells you why solving hubble tension is not simple. Simply increasing the inferred value of (H_0) through late-time modifications does not, by itself, resolve the Hubble tension. Similarly, reducing the sound horizon through early-time physics may alleviate the (H_0) discrepancy, but it can worsen the (S_8) tension and introduce additional inconsistencies with observations of cosmic structure growth. A viable cosmological solution must therefore remain simultaneously consistent with CMB, BAO, supernova, and large-scale-structure measurements.
